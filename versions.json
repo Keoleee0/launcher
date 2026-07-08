@@ -1,0 +1,20 @@
+[
+  {
+    "name": "1.21.94 - Release",
+    "status": "Available",
+    "size": "1.85 GB",
+    "downloadUrl": "https://example.com/mc_1.21.94.zip"
+  },
+  {
+    "name": "1.21.80 - Release",
+    "status": "Available",
+    "size": "1.72 GB",
+    "downloadUrl": "https://example.com/mc_1.21.80.zip"
+  },
+  {
+    "name": "1.20.73 - Release",
+    "status": "Available",
+    "size": "1.68 GB",
+    "downloadUrl": "https://example.com/mc_1.20.73.zip"
+  }
+]
